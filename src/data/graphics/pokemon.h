@@ -947,6 +947,11 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #else
     const u8 gMonIcon_Pikachu[] = INCGFX_U8("graphics/pokemon/pikachu/icon_gba.png", ".4bpp.rlfast");
 #endif //P_GBA_STYLE_SPECIES_ICONS
+    const u8  gMonEggIcon_Pikachu[] = INCGFX_U8("graphics/pokemon/pikachu/icon_egg.png", ".4bpp.rlfast");
+    const u32 gMonEggGfx_Pikachu[] = INCGFX_U32("graphics/pokemon/pikachu/egg_sprite.png", ".4bpp.smol");
+    const u16 gMonEggPal_Pikachu[] = INCGFX_U16("graphics/pokemon/pikachu/egg_sprite.png", ".gbapal");
+    const u32 gMonHatchGfx_Pikachu[] = INCGFX_U32("graphics/pokemon/pikachu/hatch.png", ".4bpp.smol");
+    const u16 gMonHatchPal_Pikachu[] = INCGFX_U16("graphics/pokemon/pikachu/hatch.png", ".gbapal");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Pikachu[] = INCGFX_U8("graphics/pokemon/pikachu/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
@@ -1544,6 +1549,11 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #else
     const u8 gMonIcon_Clefable[] = INCGFX_U8("graphics/pokemon/clefable/icon_gba.png", ".4bpp.rlfast");
 #endif //P_GBA_STYLE_SPECIES_ICONS
+    const u8  gMonEggIcon_Clefable[] = INCGFX_U8("graphics/pokemon/clefable/icon_egg.png", ".4bpp.rlfast");
+    const u32 gMonEggGfx_Clefable[] = INCGFX_U32("graphics/pokemon/clefable/egg_sprite.png", ".4bpp.smol");
+    const u16 gMonEggPal_Clefable[] = INCGFX_U16("graphics/pokemon/clefable/egg_sprite.png", ".gbapal");
+    const u32 gMonHatchGfx_Clefable[] = INCGFX_U32("graphics/pokemon/clefable/hatch.png", ".4bpp.smol");
+    const u16 gMonHatchPal_Clefable[] = INCGFX_U16("graphics/pokemon/clefable/hatch.png", ".gbapal");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Clefable[] = INCGFX_U8("graphics/pokemon/clefable/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
@@ -1728,6 +1738,11 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #else
     const u8 gMonIcon_Wigglytuff[] = INCGFX_U8("graphics/pokemon/wigglytuff/icon_gba.png", ".4bpp.rlfast");
 #endif //P_GBA_STYLE_SPECIES_ICONS
+    const u8  gMonEggIcon_Wigglytuff[] = INCGFX_U8("graphics/pokemon/wigglytuff/icon_egg.png", ".4bpp.rlfast");
+    const u32 gMonEggGfx_Wigglytuff[] = INCGFX_U32("graphics/pokemon/wigglytuff/egg_sprite.png", ".4bpp.smol");
+    const u16 gMonEggPal_Wigglytuff[] = INCGFX_U16("graphics/pokemon/wigglytuff/egg_sprite.png", ".gbapal");
+    const u32 gMonHatchGfx_Wigglytuff[] = INCGFX_U32("graphics/pokemon/wigglytuff/hatch.png", ".4bpp.smol");
+    const u16 gMonHatchPal_Wigglytuff[] = INCGFX_U16("graphics/pokemon/wigglytuff/hatch.png", ".gbapal");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Wigglytuff[] = INCGFX_U8("graphics/pokemon/wigglytuff/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
@@ -4209,6 +4224,11 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #else
     const u8 gMonIcon_Exeggutor[] = INCGFX_U8("graphics/pokemon/exeggutor/icon_gba.png", ".4bpp.rlfast");
 #endif //P_GBA_STYLE_SPECIES_ICONS
+    const u8  gMonEggIcon_Exeggutor[] = INCGFX_U8("graphics/pokemon/exeggutor/icon_egg.png", ".4bpp.rlfast");
+    const u32 gMonEggGfx_Exeggutor[] = INCGFX_U32("graphics/pokemon/exeggutor/egg_sprite.png", ".4bpp.smol");
+    const u16 gMonEggPal_Exeggutor[] = INCGFX_U16("graphics/pokemon/exeggutor/egg_sprite.png", ".gbapal");
+    const u32 gMonHatchGfx_Exeggutor[] = INCGFX_U32("graphics/pokemon/exeggutor/hatch.png", ".4bpp.smol");
+    const u16 gMonHatchPal_Exeggutor[] = INCGFX_U16("graphics/pokemon/exeggutor/hatch.png", ".gbapal");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Exeggutor[] = INCGFX_U8("graphics/pokemon/exeggutor/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
@@ -4672,6 +4692,11 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #else
     const u8 gMonIcon_Chansey[] = INCGFX_U8("graphics/pokemon/chansey/icon_gba.png", ".4bpp.rlfast");
 #endif //P_GBA_STYLE_SPECIES_ICONS
+    const u8  gMonEggIcon_Chansey[] = INCGFX_U8("graphics/pokemon/chansey/icon_egg.png", ".4bpp.rlfast");
+    const u32 gMonEggGfx_Chansey[] = INCGFX_U32("graphics/pokemon/chansey/egg_sprite.png", ".4bpp.smol");
+    const u16 gMonEggPal_Chansey[] = INCGFX_U16("graphics/pokemon/chansey/egg_sprite.png", ".gbapal");
+    const u32 gMonHatchGfx_Chansey[] = INCGFX_U32("graphics/pokemon/chansey/hatch.png", ".4bpp.smol");
+    const u16 gMonHatchPal_Chansey[] = INCGFX_U16("graphics/pokemon/chansey/hatch.png", ".gbapal");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Chansey[] = INCGFX_U8("graphics/pokemon/chansey/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
@@ -5326,6 +5351,11 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #else
     const u8 gMonIcon_Electabuzz[] = INCGFX_U8("graphics/pokemon/electabuzz/icon_gba.png", ".4bpp.rlfast");
 #endif //P_GBA_STYLE_SPECIES_ICONS
+    const u8  gMonEggIcon_Elekid[] = INCGFX_U8("graphics/pokemon/electabuzz/icon_egg.png", ".4bpp.rlfast");
+    const u32 gMonEggGfx_Elekid[] = INCGFX_U32("graphics/pokemon/electabuzz/egg_sprite.png", ".4bpp.smol");
+    const u16 gMonEggPal_Elekid[] = INCGFX_U16("graphics/pokemon/electabuzz/egg_sprite.png", ".gbapal");
+    const u32 gMonHatchGfx_Elekid[] = INCGFX_U32("graphics/pokemon/electabuzz/hatch.png", ".4bpp.smol");
+    const u16 gMonHatchPal_Elekid[] = INCGFX_U16("graphics/pokemon/electabuzz/hatch.png", ".gbapal");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Electabuzz[] = INCGFX_U8("graphics/pokemon/electabuzz/footprint.png", ".1bpp");
 #endif //P_FOOTPRINTS
