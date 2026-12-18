@@ -501,7 +501,7 @@ bool32 IsTruantMonVulnerable(enum BattlerId battlerAI, enum BattlerId opposingBa
         enum BattleMoveEffects effect = GetMoveEffect(move);
         if (effect == EFFECT_PROTECT && move != MOVE_ENDURE)
             return TRUE;
-        if (effect == EFFECT_SEMI_INVULNERABLE && AI_IsSlower(battlerAI, opposingBattler, GetAIChosenMove(battlerAI), predictedMove, CONSIDER_PRIORITY))
+        if (IsTwoTurnSemiInvulnerableMove(move) && AI_IsSlower(battlerAI, opposingBattler, GetAIChosenMove(battlerAI), predictedMove, CONSIDER_PRIORITY))
             return TRUE;
     }
     return FALSE;
@@ -1206,6 +1206,16 @@ static bool32 AI_IsMoveEffectInMinus(enum BattlerId battlerAtk, enum BattlerId b
     if (IsExplosionMove(move))
         return TRUE;
 
+    if (IsTwoTurnSemiInvulnerableMove(move))
+    {
+        if (abilityAtk == ABILITY_NO_GUARD || abilityDef == ABILITY_NO_GUARD)
+        {
+            if (gAiLogicData->holdEffects[battlerAtk] != HOLD_EFFECT_POWER_HERB)
+                return TRUE;
+        }
+        return FALSE;
+    }
+
     switch (GetMoveEffect(move))
     {
     case EFFECT_MAX_HP_50_RECOIL:
@@ -1216,13 +1226,6 @@ static bool32 AI_IsMoveEffectInMinus(enum BattlerId battlerAtk, enum BattlerId b
     case EFFECT_RECOIL_IF_MISS:
         if (AI_IsDamagedByRecoil(battlerAtk))
             return TRUE;
-        break;
-    case EFFECT_SEMI_INVULNERABLE:
-        if (abilityAtk == ABILITY_NO_GUARD || abilityDef == ABILITY_NO_GUARD)
-        {
-            if (gAiLogicData->holdEffects[battlerAtk] != HOLD_EFFECT_POWER_HERB)
-                return TRUE;
-        }
         break;
     case EFFECT_DREAM_EATER:
         if (abilityDef == ABILITY_LIQUID_OOZE && GetConfig(B_DREAM_EATER_LIQUID_OOZE) >= GEN_5)
@@ -3353,7 +3356,7 @@ bool32 IsTwoTurnNotSemiInvulnerableMove(enum BattlerId battlerAtk, enum Move mov
         .moveEffect = GetMoveEffect(move),
     };
 
-    if (!gBattleMoveEffects[cv.moveEffect].twoTurnEffect)
+    if (!IsTwoTurnMove(move))
         return FALSE;
 
     for (enum BattlerId battler = 0; battler < gBattlersCount; battler++)
@@ -5202,7 +5205,11 @@ bool32 IsConsideringZMove(enum BattlerId battlerAtk, enum BattlerId battlerDef, 
     if (GetMovePower(move) == 0 && GetMoveZEffect(move) == Z_EFFECT_NONE)
         return FALSE;
 
-    return gBattleStruct->gimmick.usableGimmick[battlerAtk] == GIMMICK_Z_MOVE && ShouldUseZMove(battlerAtk, battlerDef, move);
+    // Edge case for Last Resort since the gimmick is active for ai calcs
+    if (GetActiveGimmick(battlerAtk) == GIMMICK_Z_MOVE)
+        return TRUE;
+
+    return GetUsableGimmick(battlerAtk) == GIMMICK_Z_MOVE && ShouldUseZMove(battlerAtk, battlerDef, move);
 }
 
 //TODO - this could use some more sophisticated logic
@@ -5406,10 +5413,10 @@ enum AIConsiderGimmick ShouldTeraFromCalcs(enum BattlerId battler, enum BattlerI
 
 void DecideTerastal(enum BattlerId battler)
 {
-    if (!CanTerastallize(battler))
+    if (GetUsableGimmick(battler) != GIMMICK_TERA)
         return;
 
-    if (gBattleStruct->gimmick.usableGimmick[battler] != GIMMICK_TERA)
+    if (!CanTerastallize(battler))
         return;
 
     if (!(gAiThinkingStruct->aiFlags[battler] & AI_FLAG_SMART_TERA))
@@ -5444,8 +5451,8 @@ void DecideTerastal(enum BattlerId battler)
     };
 
     struct AiCalcValues aiCalcWithTera = {
-        .gimmickAtk = gBattleStruct->gimmick.usableGimmick[opposingBattler],
-        .gimmickDef = gBattleStruct->gimmick.usableGimmick[battler],
+        .gimmickAtk = GetUsableGimmick(opposingBattler),
+        .gimmickDef = GetUsableGimmick(battler),
         .weather = weather,
         .terrain = gFieldTimers.terrain,
     };
