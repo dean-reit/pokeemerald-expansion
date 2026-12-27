@@ -26,6 +26,7 @@
 #include "constants/items.h"
 #include "constants/moves.h"
 #include "config/save.h"
+#include "config/text.h"
 // quest menu
 #include "constants/quests.h"
 

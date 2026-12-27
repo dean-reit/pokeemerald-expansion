@@ -1,128 +1,128 @@
 gOtherText_NewName::
-	.string "New Name$"
+	.string "[New Name]$"
 
 gNameChoice_Green::
-	.string "Green$"
+	.string "[Green]$"
 
 gNameChoice_Red::
-	.string "Red$"
+	.string "[Red]$"
 
 gNameChoice_Leaf::
-	.string "Leaf$"
+	.string "[Leaf]$"
 
 gNameChoice_Fire::
-	.string "Fire$"
+	.string "[Fire]$"
 
 gNameChoice_Gary::
-	.string "Gary$"
+	.string "[Gary]$"
 
 gNameChoice_Kaz::
-	.string "Blue$"
+	.string "[Kaz]$"
 
 gNameChoice_Toru::
-	.string "Toru$"
+	.string "[Toru]$"
 
 gNameChoice_Ash::
-	.string "Ash$"
+	.string "[Ash]$"
 
 gNameChoice_Kene::
-	.string "Kene$"
+	.string "[Kene]$"
 
 gNameChoice_Geki::
-	.string "Geki$"
+	.string "[Geki]$"
 
 gNameChoice_Jak::
-	.string "Jak$"
+	.string "[Jak]$"
 
 gNameChoice_Janne::
-	.string "Janne$"
+	.string "[Janne]$"
 
 gNameChoice_Jonn::
-	.string "Jonn$"
+	.string "[Jonn]$"
 
 gNameChoice_Kamon::
-	.string "Kamon$"
+	.string "[Kamon]$"
 
 gNameChoice_Karl::
-	.string "Karl$"
+	.string "[Karl]$"
 
 gNameChoice_Taylor::
-	.string "Taylor$"
+	.string "[Taylor]$"
 
 gNameChoice_Oscar::
-	.string "Oscar$"
+	.string "[Oscar]$"
 
 gNameChoice_Hiro::
-	.string "Hiro$"
+	.string "[Hiro]$"
 
 gNameChoice_Max::
-	.string "Max$"
+	.string "[Max]$"
 
 gNameChoice_Jon::
-	.string "Jon$"
+	.string "[Jon]$"
 
 gNameChoice_Ralph::
-	.string "Ralph$"
+	.string "[Ralph]$"
 
 gNameChoice_Kay::
-	.string "Kay$"
+	.string "[Kay]$"
 
 gNameChoice_Tosh::
-	.string "Tosh$"
+	.string "[Tosh]$"
 
 gNameChoice_Roak::
-	.string "Roak$"
+	.string "[Roak]$"
 
 gNameChoice_Omi::
-	.string "Omi$"
+	.string "[Omi]$"
 
 gNameChoice_Jodi::
-	.string "Jodi$"
+	.string "[Jodi]$"
 
 gNameChoice_Amanda::
-	.string "Amanda$"
+	.string "[Amanda]$"
 
 gNameChoice_Hillary::
-	.string "Hillary$"
+	.string "[Hillary]$"
 
 gNameChoice_Makey::
-	.string "Makey$"
+	.string "[Makey]$"
 
 gNameChoice_Michi::
-	.string "Michi$"
+	.string "[Michi]$"
 
 gNameChoice_Paula::
-	.string "Paula$"
+	.string "[Paula]$"
 
 gNameChoice_June::
-	.string "June$"
+	.string "[June]$"
 
 gNameChoice_Cassie::
-	.string "Cassie$"
+	.string "[Cassie]$"
 
 gNameChoice_Rey::
-	.string "Rey$"
+	.string "[Rey]$"
 
 gNameChoice_Seda::
-	.string "Seda$"
+	.string "[Seda]$"
 
 gNameChoice_Kiko::
-	.string "Kiko$"
+	.string "[Kiko]$"
 
 gNameChoice_Mina::
-	.string "Mina$"
+	.string "[Mina]$"
 
 gNameChoice_Norie::
-	.string "Norie$"
+	.string "[Norie]$"
 
 gNameChoice_Sai::
-	.string "Sai$"
+	.string "[Sai]$"
 
 gNameChoice_Momo::
-	.string "Momo$"
+	.string "[Momo]$"
 
 gNameChoice_Suzi::
-	.string "Suzi$"
+	.string "[Suzi]$"
 
 gControlsGuide_Text_Intro::
 	.string "The various buttons will be explained in\n"
@@ -143,7 +143,7 @@ gControlsGuide_Text_BButton::
 
 gControlsGuide_Text_StartButton::
 	.string "Press this button to open the\n"
-	.string "MENU.$"
+	.string "[Menu].$"
 
 gControlsGuide_Text_SelectButton::
 	.string "Used to shift items and to use\n"
@@ -163,9 +163,9 @@ gPikachuIntro_Text_Page1::
 	.string "enter, you will embark on a grand\n"
 	.string "adventure with you as the hero.\n"
 	.string "\n"
-	.string "Some things may be different\n"
-	.string "from what you remember, but you\n"
-	.string "already knew that, right?$"
+	.string "Things may be different from what\n"
+	.string "you remember, but you already\n"
+	.string "knew that going in, right?$"
 
 gPikachuIntro_Text_Page2::
 	.string "New paths will open to you by helping\n"
@@ -178,7 +178,7 @@ gPikachuIntro_Text_Page2::
 
 gPikachuIntro_Text_Page3::
 	.string "I hope that this romhack experience\n"
-	.string "is “refresing” enough, and mostly,\n"
+	.string "is “refreshing” enough, and mostly,\n"
 	.string "still fun while accomplishing what I\n"
 	.string "set out to do with it.\n"
 	.string "That was my biggest objective.\n"
@@ -186,24 +186,25 @@ gPikachuIntro_Text_Page3::
 	.string "adventure begin!$"
 
 gOakSpeech_Text_WelcomeToTheWorld::
-	.string "Hello, there! Glad to meet you!\p"
-	.string "Welcome to the world of Pokémon!\p"
-	.string "My name is Oak.\p"
-	.string "People affectionately refer to me as\n"
-	.string "the Pokémon Professor.\p$"
+	.string "Hello, there!\n"
+	.string "Glad to meet you!\p"
+	.string "Welcome to the world of [Pokémon]!\p"
+	.string "My name is [Oak].\p"
+	.string "People affectionately refer to me\n"
+	.string "as the [Pokémon Professor].\p$"
 
 gOakSpeech_Text_ThisWorld::
 	.string "This world…$"
 
 gOakSpeech_Text_IsInhabitedFarAndWide::
-	.string "…is inhabited far and wide by creatures\n"
-	.string "called Pokémon.\p$"
+	.string "…is inhabited far and wide by\n"
+	.string "creatures called [Pokémon].\p$"
 
 gOakSpeech_Text_IStudyPokemon::
-	.string "For some people, Pokémon are pets.\n"
+	.string "For some people, [Pokémon] are pets.\n"
 	.string "Others use them for battling.\p"
 	.string "As for myself…\p"
-	.string "I study Pokémon as a profession.\p$"
+	.string "I study [Pokémon] as a profession.\p$"
 
 gOakSpeech_Text_TellMeALittleAboutYourself::
 	.string "But first, tell me a little about\n"
@@ -235,7 +236,7 @@ gOakSpeech_Text_RememberRivalsName::
 
 gOakSpeech_Text_LetsGo::
 	.string "{PLAYER}!\p"
-	.string "Your very own Pokémon legend is about\n"
-	.string "to unfold!\p"
-	.string "A world of dreams and adventures with\n"
-	.string "Pokémon awaits! Let's go!$"
+	.string "Your very own [Pokémon] legend is\n"
+	.string "about to unfold!\p"
+	.string "A world of dreams and adventures\n"
+	.string "with [Pokémon] awaits! Let's go!$"

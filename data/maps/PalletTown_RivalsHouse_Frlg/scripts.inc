@@ -185,15 +185,15 @@ PalletTown_RivalsHouse_Text_ErrandForGrandpaThisWillHelp::
 	.string "Here, this will help you.$"
 
 PalletTown_RivalsHouse_Text_ReceivedTownMapFromDaisy::
-	.string "{PLAYER} received a TOWN MAP\n"
-	.string "from DAISY.$"
+	.string "{PLAYER} received a [Town Map]\n"
+	.string "from [Daisy].$"
 
 PalletTown_RivalsHouse_Text_DontHaveSpaceForThis::
 	.string "You don't have space for this in\n"
-	.string "your BAG.$"
+	.string "your [Bag].$"
 
 PalletTown_RivalsHouse_Text_ExplainTownMap::
-	.string "You can use the TOWN MAP to find\n"
+	.string "You can use the [Town Map] to find\n"
 	.string "out where you are, or check the\l"
 	.string "names of places.$"
 
@@ -204,7 +204,7 @@ PalletTown_RivalsHouse_Text_PleaseGiveMonsRest::
 	.string "them a rest.$"
 
 PalletTown_RivalsHouse_Text_ItsBigMapOfKanto::
-	.string "It's a big map of the KANTO region.\n"
+	.string "It's a big map of the [Kanto] region.\n"
 	.string "Now this would be useful!$"
 
 PalletTown_RivalsHouse_Text_ShelvesCrammedFullOfBooks::
@@ -217,7 +217,7 @@ PalletTown_RivalsHouse_Text_LikeMeToGroomMon::
 	.string "I'm about to have some tea.\n"
 	.string "Would you like to join me?\p"
 	.string "Oh, but look.\n"
-	.string "Your Pokémon are a little dirty.\p"
+	.string "Your [Pokémon] are a little dirty.\p"
 	.string "Would you like me to groom one?$"
 
 PalletTown_RivalsHouse_Text_DontNeedAnyGrooming::
@@ -234,18 +234,18 @@ PalletTown_RivalsHouse_Text_LookingNiceInNoTime::
 PalletTown_RivalsHouse_Text_ThereYouGoAllDone::
 #ifdef BUGFIX @ The localizers missed what should be a textcolor change in the localizations.
 	.string "{COLOR DARK_GRAY}{STR_VAR_1} looks dreamily content…\p"
-	.string "{COLOR RED}DAISY: There you go! All done.\n"
+	.string "{COLOR RED}[Daisy]: There you go! All done.\n"
 #else @ In the JP games, gender-based text used a different font instead of different colors.
 	.string "{FONT_NORMAL}{STR_VAR_1} looks dreamily content…\p"
-	.string "{FONT_FEMALE}DAISY: There you go! All done.\n"
+	.string "{FONT_FEMALE}[Daisy]: There you go! All done.\n"
 #endif
 	.string "See? Doesn't it look nice?\p"
 	.string "Giggle…\n"
-	.string "It's such a cute Pokémon.$"
+	.string "It's such a cute [Pokémon].$"
 
 PalletTown_RivalsHouse_Text_CantGroomAnEgg::
 	.string "Oh, sorry. I honestly can't\n"
-	.string "groom an EGG.$"
+	.string "groom an [Egg].$"
 
 PalletTown_RivalsHouse_Text_MayISeeFirstMon::
 	.string "Your Pokémon grow to love\n"
@@ -256,7 +256,7 @@ PalletTown_RivalsHouse_Text_MayISeeFirstMon::
 PalletTown_RivalsHouse_Text_CouldntLoveYouMore::
 	.string "It couldn't possibly love you\n"
 	.string "any more than it does now.\p"
-	.string "Your Pokémon is happy beyond\n"
+	.string "Your [Pokémon] is happy beyond\n"
 	.string "words.$"
 
 PalletTown_RivalsHouse_Text_ItLooksVeryHappy::
@@ -275,7 +275,7 @@ PalletTown_RivalsHouse_Text_ItsWarmingUpToYou::
 PalletTown_RivalsHouse_Text_NotFamiliarWithYouYet::
 	.string "It's not quite familiar with you\n"
 	.string "yet.\p"
-	.string "Pokémon are all quite wary when\n"
+	.string "[Pokémon] are all quite wary when\n"
 	.string "you first get them.$"
 
 PalletTown_RivalsHouse_Text_DontLikeWayItGlaresAtYou::
@@ -288,9 +288,8 @@ PalletTown_RivalsHouse_Text_WhyWouldMonHateYouSoMuch::
 	.string "…Um, it's not easy for me to say\n"
 	.string "this, but…\p"
 	.string "Is there some reason why your\n"
-	.string "Pokémon would hate you so much?$"
+	.string "[Pokémon] would hate you so much?$"
 
 PalletTown_RivalsHouse_Text_LovelyAndSweetClefairy::
 	.string "“The lovely and sweet\n"
-	.string "CLEFAIRY”$"
-
+	.string "[Clefairy]”$"
